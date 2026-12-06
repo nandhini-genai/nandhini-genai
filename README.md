@@ -6,7 +6,7 @@ I'm passionate about turning ideas into intelligent solutions using Generative A
 
 I love exploring how AI can solve real-world problems, make workflows smarter, and create meaningful experiences.
 
-🚀 What I'm Currently Exploring
+🚀** What I'm Currently Exploring**
 
 🧠 Large Language Models (LLMs) & Prompt Engineering
 
@@ -30,16 +30,16 @@ Vector Databases: FAISS, ChromaDB
 
 Tools: Git, GitHub, VS Code
 
-🌱 My Current Mission
+🌱 **My Current Mission**
 
 Learn continuously. Build fearlessly. Experiment with new ideas. Turn curiosity into working AI applications.
 
-✨ A Little Something About Me
+✨ **A Little Something About Me**
 
 I believe the best way to learn technology is to build with it. Every project is an opportunity to explore, experiment, and grow.
 
 "Curious mind. Creative thinking. Intelligent solutions." 🚀
 
-🤝 Let's Connect!
+🤝 **Let's Connect!**
 
 Always happy to connect with fellow developers, AI enthusiasts, and people building exciting things!
